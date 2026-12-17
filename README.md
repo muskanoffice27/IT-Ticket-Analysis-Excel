@@ -48,9 +48,9 @@ The analysis covers 97,498 IT tickets handled by 50 agents over five years (2016
 
 ## Project Files
 
-- Excel workbook containing data analysis and dashboard. <a href=""
-- Project documentation.
-- Presentation summarizing findings and recommendations.
+- Excel workbook containing data analysis and dashboard. <a href="https://github.com/muskanoffice27/IT-Ticket-Analysis-Excel/blob/main/Template%20(IT%20Tickets).xlsx"> Excel File Link </a>
+- Project documentation. <a href="https://github.com/muskanoffice27/IT-Ticket-Analysis-Excel/blob/main/Doc%20Template%20(IT%20Tickets).docx"> Documentation File Link </a>
+- Presentation summarizing findings and recommendations. <a href="https://github.com/muskanoffice27/IT-Ticket-Analysis-Excel/blob/main/IT%20Ticket%20Analysis.pptx"> Presentation File Link </a>
 
 ## Author
 
