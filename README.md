@@ -6,6 +6,9 @@ This project analyzes IT support ticket data using Microsoft Excel to identify t
 
 The analysis covers 97,498 IT tickets handled by 50 agents over five years (2016–2020).
 
+<img width="567" height="373" alt="Dashboard" src="https://github.com/user-attachments/assets/f74747db-fbcd-4605-976d-93ca25ab82a6" />
+
+
 ## ObjectivesThis project analyzes IT support ticket data using Microsoft Excel to identify trends, evaluate agent performance, and understand ticket resolution efficiency.
 
 The analysis covers 97,498 IT tickets handled by 50 agents over five years (2016–2020).
@@ -45,7 +48,7 @@ The analysis covers 97,498 IT tickets handled by 50 agents over five years (2016
 
 ## Project Files
 
-- Excel workbook containing data analysis and dashboard.
+- Excel workbook containing data analysis and dashboard. <a href=""
 - Project documentation.
 - Presentation summarizing findings and recommendations.
 
